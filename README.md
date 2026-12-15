@@ -1,0 +1,1 @@
+# -koncurs-24-bita
